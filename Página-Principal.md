@@ -7,6 +7,4 @@ Los usuarios podrán explorar un catálogo de productos con listados detallados 
 Para garantizar transacciones seguras, la aplicación integrará un proceso de compra con pasarelas de pago confiables, asegurando que tanto compradores como vendedores tengan una experiencia sin riesgos en cada transacción.
 
 ## Integrantes
-Andrés Suárez R
-Alejandro Zapata G
-Samuel Alarcón G
+Andrés Suárez R, Alejandro Zapata G y Samuel Alarcón G
