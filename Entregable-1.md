@@ -62,6 +62,6 @@ Además, el desarrollo de esta plataforma dotará al equipo de habilidades clave
 
 ![UML Tópicos Software](https://github.com/user-attachments/assets/b373c2bf-b85b-4b95-bd7b-fb20136186d9)
 
-## 3. Diagrama de arquitectura
+## 4. Diagrama de arquitectura
 
 ![Diagrama_MVT_Django](https://github.com/user-attachments/assets/62329a36-c0d2-408c-a0a3-d896f8540d93)
