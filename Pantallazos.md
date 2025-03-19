@@ -2,7 +2,7 @@
 ![9d49be7c-a0d6-441d-985e-4734f4d59247](https://github.com/user-attachments/assets/bc4ded37-2324-4627-ab5a-6b256891f8a5)
 
 ### Interfaz del catálogo de productos
-![image](https://github.com/user-attachments/assets/55c9b5c8-e26b-44d1-9705-06e654c4a9bc)
+![image](https://github.com/user-attachments/assets/9a26c3dc-47c8-45c3-819f-bbaab166cd9b)
 
 
 ### Interfaz de carrito
