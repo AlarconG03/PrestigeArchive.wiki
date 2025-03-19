@@ -9,7 +9,8 @@
 **Descripción:** Permite a los usuarios suscribirse para recibir actualizaciones y promociones a través del correo electrónico.
 
 **Ubicación en el código:**  
-- **Vista de suscripción:** `views.py`, línea **572** (`NewsletterSubscribeView`). 
+- **Vista de suscripción:** `views.py`, línea **572** (`NewsletterSubscribeView`).
+- **Modelo de Newsletter:** models.py, línea **153** (Newsletter)​ 
 
 ## 3. Filtros de búsqueda
 **Descripción:** Proporciona opciones para que los usuarios filtren los productos por categoría, precio y orden de listado.
