@@ -1,5 +1,3 @@
-# Funcionalidades Clave
-
 ## 1. Barra de búsqueda por nombre
 **Descripción:** Permite a los usuarios buscar productos por nombre mostrando los resultados en una página dedicada.
 
