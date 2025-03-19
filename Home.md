@@ -8,3 +8,6 @@ Para garantizar transacciones seguras, la aplicación integrará un proceso de c
 
 ## Integrantes
 Andrés Suárez R, Alejandro Zapata G y Samuel Alarcón G
+
+[Funcionalidades Interesantes](https://github.com/AlarconG03/PrestigeArchive/wiki/Funcionalidades-Interesantes)
+[Pantallazos](https://github.com/AlarconG03/PrestigeArchive/wiki/Pantallazos)
